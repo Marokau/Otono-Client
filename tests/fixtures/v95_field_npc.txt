@@ -1,0 +1,9 @@
+# Synthetic v95 channel field-state fixtures for NPCs.
+# Hex is uppercase with no separators and includes the packet opcode.
+# All values are synthetic; no credential, PIC, account, machine, or live
+# session material is present.
+npc_enter_311=37012B020000D00700009CFF38FF010B00CEFF320001
+npc_leave_312=38012B020000
+npc_controller_acquire_313=3901012C020000D10700006AFF06FF020C00C4FF3C0001
+npc_controller_release_313=3901002D020000
+npc_move_314=3A012B02000000000000000000000000010085FF38FE000000002A0000000000070000

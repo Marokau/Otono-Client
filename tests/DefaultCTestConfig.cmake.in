@@ -1,0 +1,4 @@
+# Match cmake --build's default for multi-config generators.
+if(NOT CTEST_CONFIGURATION_TYPE)
+    set(CTEST_CONFIGURATION_TYPE "@MAPLE_DEFAULT_TEST_CONFIG@")
+endif()

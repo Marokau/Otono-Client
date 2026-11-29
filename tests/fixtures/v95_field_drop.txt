@@ -1,0 +1,7 @@
+# Synthetic v95 channel field-state fixtures for drops.
+# Hex is uppercase with no separators and includes the packet opcode.
+# All values are synthetic; no credential, PIC, account, machine, or live
+# session material is present.
+drop_enter_meso_322=420102780300000100093D00393000000044FDE0FC048701000000
+drop_enter_item_322=4201017903000000010000000200000000010002000300000000000000000000000000000000000000
+drop_leave_324=44010078030000

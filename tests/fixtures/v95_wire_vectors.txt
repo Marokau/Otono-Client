@@ -1,0 +1,16 @@
+# Synthetic v95 wire vectors. Hex is uppercase and contains no separators.
+# No credential, PIC, account, machine, or live session material is present.
+version=95
+patch_ascii=31
+locale=08
+handshake_client_send_iv=11223344
+handshake_client_receive_iv=55667788
+handshake_frame=0E005F00010031112233445566778808
+client_pre_iv=4D23C72B
+client_plaintext=01000500616C706861040062657461000102030405060708090A0B0C0D0E0F0000000002000000000000
+client_frame=982BB22BFC4586900137551D1C02DAC249206F7451F24AD0459424795B3CBF5A073CFFAB8A756E7D42855929E1D6
+client_post_iv=9374B162
+server_pre_iv=11223344
+server_plaintext=0000000000002A000000000000000000000000000000
+server_frame=93BB85BBE9316FC5F7FA2EBA007DCFEDBE2FBA3B7BA39DBCB15B
+server_post_iv=E124AE28

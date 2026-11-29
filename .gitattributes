@@ -1,0 +1,2 @@
+# The schema dump is written in binary mode and compared byte for byte by CTest.
+/docs/UI_SCHEMA.md text eol=lf
